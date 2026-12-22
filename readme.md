@@ -1,5 +1,5 @@
 # PC monitor and control project
-This project is a small desk console built using an ESP32 microcontroller. It shows a laptop's CPU usage, RAM and gpu usage and top 5 programs occupying programs using the cpu on an OLED screen. The user can switch between options with a rotary encoder and can set the laptop's volume and lock it using the encoder and the switch. A Python script runs on the laptop to collect the data and talk to the ESP32 over WiFi using simple HTTP requests. The software is written in C with ESP-IDF,  which runs on the FreeRTOS real-time operating system.
+This project is a small desk device built with an ESP32 microcontroller. It shows a laptop's CPU usage, RAM and gpu usage and top 5 programs using the cpu on an OLED screen. The user can switch between options with a rotary encoder and can set the laptop's volume and lock it using the encoder and the switch. A Python script runs on the laptop to collect the data and talk to the ESP32 over WiFi using simple HTTP requests. The software is written in C with ESP-IDF,  which runs on the FreeRTOS real-time operating system.
 
 # The pages
 - home page
